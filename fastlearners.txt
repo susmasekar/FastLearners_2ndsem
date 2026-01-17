@@ -1,0 +1,35 @@
+MODULE 1:
+1.Determine whether a number satisfies special numeric properties.
+2.Evaluate expressions where operator precedence changes output.
+3.Identify numbers following specific mathematical progressions.
+4.Implement a decision engine for travel scheduling.
+5.Solve real-world selection problems using nested conditions.
+6.Optimize conditional checks to minimize comparisons.
+7.Detect boundary conditions in large numeric inputs.
+8.Implement condition-driven output formatting.
+9.Handle edge cases in chained conditional systems.
+10.Create compact logic for classification problems.
+
+MODULE 2:
+1.Compute the running sum of a numeric list.
+2.Rotate elements in a list by a given count.
+3.Detect duplicate values in large datasets.
+4.Remove zeros from a list while preserving order.
+5.Validate whether a string is a palindrome.
+6.Analyze bit-level patterns in numeric sequences.
+7.Find missing elements from a sequence.
+8.Optimize nested loops for performance.
+9.Manipulate strings using index-based logic.
+10.Solve pattern-based problems with minimal variables.
+
+MODULE 3:
+1.Compute GCD of multiple values using recursion.
+2.Analyze string patterns using recursive logic.
+3.Solve mathematical problems using recursive reduction.
+4.Optimize recursive solutions to avoid redundancy.
+5.Handle large file data efficiently.
+6.Detect patterns in recursive sequences.
+7.Combine recursion with list processing.
+8.Design reusable utility functions.
+9.Handle edge cases in recursive calls.
+10.Apply recursion to real-world problem scenarios.
